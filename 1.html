@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seminar Schedule & Campus Map</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin: 0;
+            padding: 0;
+        }
+        nav {
+            background-color: #333;
+            padding: 10px;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 10px;
+            font-size: 18px;
+        }
+        iframe what i{
+            width: 40%;
+            height: 300px;
+            border: 2px solid black;
+            margin: 20px 0;
+            frameborder: 0;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Seminar Schedule & Campus Map</h1>
+</header>
+
+<nav>
+    <a href="#table">Seminar Schedule</a>
+    <a href="#map">Campus Map</a>
+</nav>
+
+<section>
+    <h2 id="table">Embedded Seminar Schedule</h2>
+    <iframe srcdoc='
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Seminar Schedule</title>
+    </head>
+    <body>
+        <table border="1" width="100%" cellpadding="5" cellspacing="0">
+            <tr>
+                <th rowspan="2">Day</th>
+                <th colspan="2">Schedule</th>
+                <th rowspan="2">Topic</th>
+            </tr>
+            <tr>
+                <th>Begin</th>
+                <th>End</th>
+            </tr>
+            <tr>
+                <td rowspan="2">Monday</td>
+                <td rowspan="2">8:00 a.m.</td>
+                <td rowspan="2">5:00 p.m.</td>
+                <td>Introduction to XML</td>
+            </tr>
+            <tr>
+                <td>Validity: DTD and Relax NG</td>
+            </tr>
+            <tr>
+                <td rowspan="3">Tuesday</td>
+                <td>8:00 a.m.</td>
+                <td>11:00 a.m.</td>
+                <td>XPath</td>
+            </tr>
+            <tr>
+                <td>11:00 a.m.</td>
+                <td>2:00 p.m.</td>
+                <td rowspan="2">XSL Transformations</td>
+            </tr>
+            <tr>
+                <td>2:00 p.m.</td>
+                <td>5:00 p.m.</td>
+            </tr>
+            <tr>
+                <td>Wednesday</td>
+                <td>8:00 a.m.</td>
+                <td>12:00 p.m.</td>
+                <td>XSL Formatting Objects</td>
+            </tr>
+        </table>
+    </body>
+    </html>' title="Seminar Table">
+    </iframe>
+
+    <h2 id="map">Embedded Campus Map</h2>
+    <h3>Graphic Era Hill University - Bhimtal Campus</h3>
+
+    <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1364.405374216063!2d79.5282716!3d29.375376!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39a0987622d2a7f3%3A0x8a1cf97c55e9e156!2sGraphic%20Era%20Hill%20University%20-%20Bhimtal%20Campus!5e0!3m2!1sen!2sin!4v1710512000000"
+        width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy">
+    </iframe>
+
+</section>
+
+<footer>
+    <p>&copy; 2025 College Seminar Page</p>
+</footer>
+
+</body>
+</html>
